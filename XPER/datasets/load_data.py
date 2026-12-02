@@ -18,6 +18,12 @@ def loan_status():
     return df
 
 
+def xper_car_loan():
+    url = "https://github.com/hi-paris/XPER/blob/main/XPER/datasets/XPER_car_loan/XPER_car_loan.csv?raw=true"
+    df = pd.read_csv(url)
+    return df
+
+
 def iris():
     data = sklearn.datasets.load_iris()
     return data

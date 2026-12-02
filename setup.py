@@ -58,11 +58,14 @@ setup(
     include_package_data=True,
     package_data={
         "": ["*.csv"],
-        "XPER": ["datasets/loan/Loan_Status.csv"],
+        "XPER": [
+            "datasets/loan/Loan_Status.csv",
+            "datasets/XPER_car_loan/XPER_car_loan.csv",
+        ],
     },
     test_suite="tests",
     tests_require=test_requirements,
     url="https://github.com/hi-paris/XPER",
-    version="0.0.91",
+    version="0.0.93",
     zip_safe=False,
 )
