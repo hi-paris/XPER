@@ -36,7 +36,7 @@ The XPER car loan dataset contains information on 7,440 car loans granted by an 
 
 By Sullivan Hué, Christophe Hurlin, Christophe Pérignon, Sébastien Saurin. 2026.
 
-Published in *Management Science*.
+Published in *Management Science*. <https://doi.org/10.1287/mnsc.2023.02025>
 
 ## Creators
 
